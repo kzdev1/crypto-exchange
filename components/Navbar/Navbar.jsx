@@ -7,6 +7,7 @@ import NavDropdown from "./NavDropdown";
 import SearchForm from "./SearchForm";
 import { navItems } from "./nav-links";
 import { navLink, dropdownLink, focusRing } from "./navStyles";
+import ThemeToggle from "@/components/ThemeToggle/ThemeToggle";
 
 export default function Navbar() {
   const [openMenuId, setOpenMenuId] = useState(null);
@@ -83,8 +84,11 @@ export default function Navbar() {
             >
               Criar conta
             </button>
-          </div>
 
+              <ThemeToggle /> 
+
+          </div>
+          
           <button
             type="button"
             aria-expanded={isMobileOpen}

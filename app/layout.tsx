@@ -7,6 +7,7 @@ import Navbar from "@/components/Navbar/Navbar";
 import MarketStatsBar from "@/components/MarketStatsBar/MarketStatsBar";
 import Footer from "@/components/Footer/Footer";
 
+
 const inter = Inter({
   variable: "--font-inter",
   subsets: ["latin"],
@@ -20,7 +21,12 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="pt-BR" className={`${inter.variable} h-full antialiased`}>
+    <html
+      lang="pt-BR"
+      className={`${inter.variable} h-full antialiased`}
+      suppressHydrationWarning
+    >
+     
       <body className="flex min-h-full flex-col" suppressHydrationWarning>
         <OfflineNotice />
         <SmoothAnchors />
